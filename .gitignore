@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+huggingface/.env
+huggingface/chapter_3/test-trainer/*
+huggingface/chapter_3/results/*
+huggingface/chapter_3/wandb/*
