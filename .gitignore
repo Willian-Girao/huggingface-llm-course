@@ -227,3 +227,4 @@ huggingface/chapter_3/results/*
 huggingface/chapter_3/wandb/*
 huggingface/*/results*
 huggingface/*/sft_*
+huggingface/*/test*
